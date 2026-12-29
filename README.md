@@ -28,6 +28,8 @@ MCP server for managing your Tailscale network (tailnet) through Claude Code and
 
 ## Installation
 
+Install Node.js 22.0.0 or later before running these commands.
+
 ```bash
 npm install
 npm run build
